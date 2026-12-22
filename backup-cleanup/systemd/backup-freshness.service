@@ -1,0 +1,9 @@
+[Unit]
+Description=Backup freshness check (newnas)
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=s1ld
+Group=s1ld
+ExecStart=/home/s1ld/backup_freshness.sh
