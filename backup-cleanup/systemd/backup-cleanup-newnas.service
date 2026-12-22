@@ -1,0 +1,12 @@
+
+[Unit]
+Description=Monthly cleanup of SQL backups on newnas (ASUSTOR)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=s1ld
+Group=s1ld
+Nice=10
+ExecStart=/home/s1ld/backup_cleanup.sh --apply --base /mnt/newnas --config /home/s1ld/backup_cleanup_newnas.conf
