@@ -1,0 +1,14 @@
+/home/s1ld/backup_cleanup.log
+/home/s1ld/backup_freshness.log
+/home/s1ld/backup_disk.log
+{
+    weekly
+    rotate 12
+    maxsize 20M
+    missingok
+    notifempty
+    compress
+    delaycompress
+    copytruncate
+    su s1ld s1ld
+}
